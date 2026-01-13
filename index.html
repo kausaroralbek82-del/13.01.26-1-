@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flashcard</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f7f2eb;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+
+      .header h1 {
+        font-size: 24px;
+      }
+
+      .segmented-btn {
+        display: flex;
+        border: 2px solid #000;
+        border-radius: 30px;
+        overflow: hidden;
+      }
+
+      .segmented-btn button {
+        border: none;
+        padding: 8px 20px;
+        background: white;
+        cursor: pointer;
+      }
+
+      .segmented-btn .active {
+        background: #f2c94c;
+        font-weight: bold;
+      }
+
+      .main {
+        display: flex;
+        gap: 20px;
+      }
+
+      .left {
+        flex: 3;
+        border: 2px solid #000;
+        border-radius: 20px;
+        padding: 20px;
+        background: #fff;
+      }
+
+      .left-top {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+      }
+
+      .filters {
+        display: flex;
+        gap: 15px;
+        font-size: 14px;
+      }
+
+      .card {
+        background: linear-gradient(135deg, #ff8fd6, #ffb6f0);
+        border-radius: 20px;
+        padding: 40px;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .card span {
+        background: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 12px;
+        display: inline-block;
+        margin-bottom: 20px;
+      }
+
+      .card h2 {
+        font-size: 26px;
+        margin: 20px 0 10px;
+      }
+
+      .progress {
+        width: 100px;
+        height: 6px;
+        background: #fff;
+        border-radius: 5px;
+        margin: 20px auto 0;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 15px;
+      }
+
+      .buttons button {
+        border-radius: 20px;
+        padding: 8px 20px;
+        border: 2px solid #000;
+        background: white;
+        cursor: pointer;
+      }
+
+      .buttons .yellow {
+        background: #f2c94c;
+        font-weight: bold;
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+      }
+
+      .right {
+        flex: 1.2;
+        border: 2px solid #000;
+        border-radius: 20px;
+        padding: 20px;
+        background: #fff;
+      }
+
+      .stat {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        border-radius: 15px;
+        margin-bottom: 15px;
+        font-weight: bold;
+      }
+
+      .blue {
+        background: #9db7f0;
+      }
+      .green {
+        background: #47d7c4;
+      }
+      .pink {
+        background: #f48fb1;
+      }
+      .purple {
+        background: #f3a1e8;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Flashcard</h1>
+        <div class="segmented-btn">
+          <button class="active">Study Mode</button>
+          <button>All Cards</button>
+        </div>
+      </div>
+
+      <div class="main">
+        <div class="left">
+          <div class="left-top">
+            <div class="filters">
+              <span
+                style="
+                  border-radius: 30px;
+                  border: 1px solid #000;
+                  padding: 5px;
+                "
+                >All Categories</span
+              >
+              <span>Hide Mastered</span>
+            </div>
+            <span
+              style="
+                border-radius: 30px;
+                border: 1px solid #000;
+                width: 100px;
+                padding: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+              "
+              >Shuffle</span
+            >
+          </div>
+
+          <div class="card">
+            <span>Web Development</span>
+            <h2>What does HTML stand for?</h2>
+            <p>Click to reveal answer</p>
+            <div class="progress"></div>
+          </div>
+
+          <div class="buttons">
+            <button class="yellow">I Know This</button>
+            <button>Reset Progress</button>
+          </div>
+
+          <div class="nav">
+            <span>← Previous</span>
+            <span>Card 1 of 40</span>
+            <span>Next →</span>
+          </div>
+        </div>
+
+        <div class="right">
+          <h3>Study Statistics</h3>
+
+          <div class="stat blue">
+            <span>Total Cards</span>
+            <span>40</span>
+          </div>
+
+          <div class="stat green">
+            <span>Mastered</span>
+            <span>11</span>
+          </div>
+
+          <div class="stat pink">
+            <span>In Progress</span>
+            <span>21</span>
+          </div>
+
+          <div class="stat purple">
+            <span>Not Started</span>
+            <span>8</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
